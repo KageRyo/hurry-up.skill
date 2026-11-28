@@ -1,11 +1,9 @@
 # hurry-up
 
-Move faster. Avoid overengineering.
-
 [![MIT License](https://img.shields.io/github/license/KageRyo/hurry-up.skill)](LICENSE)
 [![Last commit](https://img.shields.io/github/last-commit/KageRyo/hurry-up.skill)](https://github.com/KageRyo/hurry-up.skill/commits/main/)
 
-`hurry-up` is a small behavior skill for AI coding agents. It keeps work focused on the smallest correct change, favors existing project patterns, limits exploration and validation to what the task needs, and leaves unrelated issues for a brief note.
+Use `hurry-up` to keep coding tasks focused on the smallest correct change. Follow the project's existing patterns, explore and test only what the task needs, and briefly note unrelated issues.
 
 ## Install
 
@@ -15,7 +13,7 @@ Open your project and paste the prompt below into a coding agent with access to 
 
 ```text
 Install hurry-up from https://github.com/KageRyo/hurry-up.skill for my current project.
-Read the repository's installation instructions and use your client's documented project-level install method.
+Read the README and install the skill in this project using the method your agent supports.
 Install the repository's root SKILL.md as hurry-up.
 If this agent uses project rules, follow the README's rules setup.
 Keep any existing installation or instructions and tell me if the destination is already in use.
